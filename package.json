@@ -1,0 +1,23 @@
+{
+  "name": "ocs-ai-bank",
+  "version": "1.0.0",
+  "description": "Local OCS answer backend - each user is billed for their own answers",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourname/ocs-ai-bank.git"
+  },
+  "keywords": [
+    "ocs",
+    "answer-bank",
+    "workbuddy"
+  ]
+}

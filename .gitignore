@@ -1,0 +1,10 @@
+# Local credentials and config - never commit
+sessions.json
+config.json
+
+# Runtime logs
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db
